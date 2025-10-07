@@ -1,0 +1,6 @@
+@ExcelParaBD_HostAddress = http://localhost:5236
+
+GET {{ExcelParaBD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
